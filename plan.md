@@ -2,7 +2,7 @@
 
 - **Workspace:** `C:\Users\nattc\OneDrive\Desktop\AI ลองไปเรื่อย\AetherArcana-Tarot`
 - **Reference Inspected:** `https://www.cybermang.com/` (Mode A — Design DNA & Copyright-Safe Rebuild with tasteful enhancements)
-- **Live Target:** Cloudflare Pages (`https://aether-arcana.pages.dev` or assigned `*.pages.dev` URL) + GitHub Repository (`nattcharoen-beep/aether-arcana`)
+- **Live Deployed URL:** Cloudflare Pages (`https://aether-arcana-tarot.pages.dev`) + GitHub Repository (`https://github.com/nattcharoen-beep/aether-arcana`)
 - **Primary Goals:**
   1. Faithfully preserve cybermang.com's nocturnal cosmic design grammar: fixed blurred header (`72px`), centered hero with cosmic nebula backdrop, 3-card staggered overlapping showcase (`-mt-24`, center card lowered), SEO editorial intro, giant astrolabe/celestial wheel backdrop, 01–04 staggered staircase workflow, 6-item `<details>` FAQ accordion, dark privacy cookie drawer/modal, trilingual switcher (`TH / EN / ZH`), and matching subpages (`/pricing`, `/reading`, `/[lang]/blog`, `/[lang]/blog/[slug]`, `/about`, `/terms`, `/privacy`, `/login`, `/register`, `/forgot-password`, `/profile`, `/checkout`).
   2. Introduce thoughtful improvements ("เปลี่ยนแปลงนิดหน่อย"):
