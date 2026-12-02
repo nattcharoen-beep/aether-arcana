@@ -2,8 +2,8 @@
 
 | Timestamp (ICT) | Stream | Agent / Role | Files / Artifact | QA Proof | Deploy / Repo Link |
 |---|---|---|---|---|---|
-| 2026-12-01 23:36 | RE Skill & Recon | `GitHub Skill Scout (Flash)` + `Cybermang Visual Inspector (Flash)` | `web-reverse-engineer/SKILL.md` + CyberMang visual/route spec | `SKILL.md` 65L YAML valid; 73 browser steps on cybermang.com | Local RE complete |
-| 2026-12-01 23:38 | Architecture & DNA | Tier 0 Director | `plan.md`, `ledger.md`, `docs/cybermang-dna.json`, `docs/cybermang-dna.md` | `JSON_OK` + `ANTISLOP_0_HITS` verified | Commit `0aa91a0` |
+| 2026-12-01 23:36 | RE Skill & Recon | `GitHub Skill Scout (Flash)` + `Reference Visual Inspector (Flash)` | `web-reverse-engineer/SKILL.md` + visual/route design spec | `SKILL.md` 65L YAML valid; 73 browser inspection steps | Local RE complete |
+| 2026-12-01 23:38 | Architecture & DNA | Tier 0 Director | `plan.md`, `ledger.md`, `docs/design-dna.json`, `docs/design-dna.md` | `JSON_OK` + `ANTISLOP_0_HITS` verified | Commit `0aa91a0` |
 | 2026-12-01 23:45 | Copyright-Free Media | `Media & Asset Specialist (Flash)` | `public/images/{hero-nebula,card-ember,og-cover,blog-1..5}.jpg` + `PROVENANCE.md` | All 8 JPGs `<220KB` visually verified (`PIL` + `read_file`) | [PROVENANCE.md](file:///C:/Users/nattc/OneDrive/Desktop/AI%20ลองไปเรื่อย/AetherArcana-Tarot/public/images/PROVENANCE.md) |
 | 2026-12-01 23:52 | Full-Stack Build | `Frontend Dept Manager (Pro)` + 3 `ui-specialist` (`Flash`) | Next.js 16 + Tailwind v4 + `COPYRIGHT_CLEARANCE.md` + trilingual `TH/EN/ZH` + 22 Major Arcana + 5 blog essays | `npx tsc --noEmit` Exit 0; `next build` 32/32 pages | Commit `0aa91a0` |
 | 2026-12-02 00:34 | QA Remediation & E2E v2 | `Remediation Manager (Flash)` + 3 `ui-specialist` + `Playwright QA Runner (Flash)` | `scripts/postbuild-rsc.mjs`, `sitemap.ts`, `not-found.tsx`, CSP `_headers`, blog/navbar i18n sync, 2-row deck, card glyphs/rotation, footer wrap, session/cookie hardening | 18/18 HTML routes + `sitemap.xml` HTTP 200; 0 console/404 errors; `22/22` cards unclipped @ 1440/768/390; 0 brand/tracker/XSS residue | Commit `0aa91a0` |

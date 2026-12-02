@@ -1,6 +1,5 @@
-# CyberMang Design DNA Specification & Architectural Trade-Offs
+# Aether Arcana Design DNA Specification & Architectural Trade-Offs
 
-- **Reference URL:** `https://www.cybermang.com/`
 - **Target Rebuild Brand:** `Aether Arcana` (100% original brand, copy, and copyright-free assets)
 - **Measured Viewports:** `1440x900` (desktop), `768x1024` (tablet), `390x844` (mobile)
 
