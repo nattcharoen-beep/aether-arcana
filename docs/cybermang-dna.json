@@ -1,0 +1,79 @@
+{
+  "domain": "cybermang.com",
+  "targetBrand": "Aether Arcana",
+  "mode": "design-dna",
+  "capturedAt": "2026-12-01",
+  "viewports": ["1440x900", "768x1024", "390x844"],
+  "tokens": {
+    "colors": {
+      "bgVoid": "#001525",
+      "bgVoidOriginal": "#021322",
+      "bgDeep": "#061b2c",
+      "surfaceMidnight": "#0b2033",
+      "surfacePanel": "#13293c",
+      "surfacePanelLight": "#183146",
+      "primaryCrimson": "#b83226",
+      "primaryHover": "#a0291f",
+      "primaryBright": "#dc4e41",
+      "accentRose": "#f5b8a8",
+      "textBright": "#ffffff",
+      "textParchment": "#f7dcb8",
+      "textSubtle": "#c4cad2",
+      "border": "rgba(247, 220, 184, 0.12)",
+      "borderSoft": "rgba(247, 220, 184, 0.06)",
+      "borderStrong": "rgba(255, 255, 255, 0.28)",
+      "glowCrimson": "rgba(184, 50, 38, 0.28)"
+    },
+    "typography": {
+      "displayFamily": "Cormorant Garamond, Anuphan, Noto Sans Thai Looped, Georgia, serif",
+      "bodyFamily": "Anuphan, Noto Sans Thai Looped, Inter, system-ui, sans-serif",
+      "thaiDisplayFamily": "Noto Sans Thai Looped, Anuphan, system-ui, sans-serif",
+      "scalePx": [96, 48, 36, 24, 18, 16, 14, 11],
+      "kickerTrackingEm": 0.3
+    },
+    "layout": {
+      "maxWidthPx": 1280,
+      "headerHeightPx": 72,
+      "columnsDesktop": 12,
+      "featureCardDesktopPx": { "width": 352, "height": 500, "centerOffsetTopPx": 40 },
+      "featureCardOverlapHeroPx": -96,
+      "stepsColumnsDesktop": 4,
+      "radiiPx": { "card": 0, "button": 0, "modal": 0, "pill": 9999, "checkbox": 2 }
+    }
+  },
+  "motion": {
+    "smoothScroll": false,
+    "drivers": ["time-ambient", "scroll-reveal", "click-hover", "interactive-card-flip"],
+    "reducedMotionSupport": true
+  },
+  "tastePrinciples": [
+    {
+      "name": "Zero-Radius Rectilinear Framing vs Rounded Pills",
+      "trigger": "Editorial tarot and pricing panels risk reading like generic SaaS dashboards when given 12px-16px corner rounding.",
+      "decision": "Enforce border-radius: 0px across all major cards, modals, inputs, and primary CTAs, reserving border-radius: 9999px strictly for prompt pills and 32px icon circles.",
+      "reason": "Creates sharp poster-like architectural edges that frame glowing radial textures cleanly without soft bubble clutter.",
+      "evidence": "Hero CTA button, 3 feature cards (352x500px), and auth panels all render 0px sharp corners in final_step_73.png."
+    },
+    {
+      "name": "Asymmetric Staggered Cadence (Cards & 01-04 Steps)",
+      "trigger": "Multiple 3-column and 4-column rows back-to-back can look rigid and repetitive on 1280px+ screens.",
+      "decision": "Pull the 3-card grid -96px over the hero seam with a +40px top drop on the middle card, and step columns 01-04 down progressively by 0px / 64px / 128px / 192px separated by 1px translucent vertical hairlines.",
+      "reason": "Directs downward reading eye flow across cosmic negative space without adding divider boxes or heavy cards.",
+      "evidence": "Observed desktop grid structure on `/` (`-mt-24`, `lg:mt-10`, `lg:pt-0/16/32/48`)."
+    },
+    {
+      "name": "Directional Bottom-Left Crimson Glow vs Uniform Card Fills",
+      "trigger": "Dark navy cards (#13293c) on a #021322 canvas risk blending flatly into the page ground.",
+      "decision": "Anchor each card with a bottom-left radial crimson glow (`at 25% 115%`, 60% blur) over dark mineral grain and a 1px warm border gradient.",
+      "reason": "Simulates upward candlelight beneath dark cardstock while keeping upper 65% of the surface calm for parchment #f7dcb8 headings.",
+      "evidence": "Feature cards in `final_step_73.png` show bright text legibility top-left and warm crimson glow along bottom corners."
+    },
+    {
+      "name": "Restraint Principle: Flat UI without WebGL Heavy Overlays",
+      "trigger": "Esoteric sites often overload GPU performance with 3D scenes, particle explosions, and multi-hue neon gradients.",
+      "decision": "Restrict palette strictly to Midnight Navy (#021322-#183146), Warm Parchment (#f7dcb8), and Single-Hue Vermilion-Crimson (#b83226), paired with a single subtle astrolabe vector ring and sparse lightweight drift.",
+      "reason": "Maintains immediate above-the-fold legibility and fast static load while preserving nocturnal mysticism.",
+      "evidence": "Confirmed zero WebGL/Three.js `<canvas>` or `<video>` tags on target; all depth achieved via layered backgrounds + radial glow."
+    }
+  ]
+}

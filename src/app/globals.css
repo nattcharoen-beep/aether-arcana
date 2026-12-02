@@ -1,0 +1,203 @@
+@import "@fontsource/cormorant-garamond/400.css";
+@import "@fontsource/cormorant-garamond/500.css";
+@import "@fontsource/cormorant-garamond/600.css";
+@import "@fontsource/cormorant-garamond/400-italic.css";
+@import "@fontsource/anuphan/400.css";
+@import "@fontsource/anuphan/500.css";
+@import "@fontsource/anuphan/600.css";
+@import "@fontsource/noto-sans-thai-looped/400.css";
+@import "@fontsource/noto-sans-thai-looped/500.css";
+@import "@fontsource/noto-sans-thai-looped/600.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "tailwindcss";
+
+:root {
+  --bg-void: #021322;
+  --bg-deep: #061b2c;
+  --surface-midnight: #0b2033;
+  --surface-panel: #13293c;
+  --surface-panel-light: #183146;
+  --accent-crimson: #b83226;
+  --accent-crimson-hover: #a0291f;
+  --accent-crimson-bright: #dc4e41;
+  --accent-rose: #f5b8a8;
+  --text-parchment: #f7dcb8;
+  --text-mist: #c4cad2;
+  --border-hairline: rgba(247, 220, 184, 0.12);
+  --border-soft: rgba(247, 220, 184, 0.06);
+  --border-strong: rgba(255, 255, 255, 0.28);
+
+  --font-display: "Cormorant Garamond", "Anuphan", "Noto Sans Thai Looped", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", Georgia, serif;
+  --font-body: "Anuphan", "Noto Sans Thai Looped", "Inter", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-void);
+    color: var(--text-mist);
+    font-family: var(--font-body);
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: var(--bg-void);
+    color: var(--text-mist);
+    font-family: var(--font-body);
+    min-height: 100vh;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: rgba(184, 50, 38, 0.45);
+    color: #ffffff;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.nav-shell {
+  background-color: rgba(6, 27, 44, 0.62);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.button-brand-glow {
+  background-color: var(--accent-crimson);
+  color: #ffffff;
+  border-radius: 0px;
+  border: 1px solid rgba(220, 78, 65, 0.45);
+  box-shadow: 0 10px 30px -10px rgba(184, 50, 38, 0.65);
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.25s ease, transform 0.2s ease;
+}
+
+.button-brand-glow:hover:not(:disabled) {
+  background-color: var(--accent-crimson-hover);
+  border-color: var(--accent-crimson-bright);
+  box-shadow: 0 14px 36px -8px rgba(220, 78, 65, 0.72);
+}
+
+.button-brand-glow:focus-visible {
+  outline: 2px solid var(--text-parchment);
+  outline-offset: 2px;
+}
+
+.card-ember-surface {
+  position: relative;
+  background-color: var(--surface-panel);
+  background-image:
+    radial-gradient(69% 69% at 25% 115%, rgba(184, 50, 38, 0.52) 0%, rgba(19, 41, 60, 0) 75%),
+    linear-gradient(180deg, var(--surface-panel-light) 0%, var(--surface-midnight) 100%);
+  border: 1px solid var(--border-hairline);
+  border-radius: 0px;
+  overflow: hidden;
+}
+
+.card-ember-surface::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("/images/card-ember.jpg");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.26;
+  mix-blend-mode: screen;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.card-ember-surface::after {
+  content: "";
+  position: absolute;
+  bottom: -24px;
+  left: -24px;
+  width: 240px;
+  height: 240px;
+  background: radial-gradient(circle, rgba(184, 50, 38, 0.42) 0%, rgba(184, 50, 38, 0) 70%);
+  filter: blur(42px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.auth-card-panel {
+  background: linear-gradient(180deg, rgba(11, 32, 51, 0.88) 0%, rgba(6, 27, 44, 0.94) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-hairline);
+  border-radius: 0px;
+  box-shadow: 0 28px 60px -24px rgba(0, 0, 0, 0.72), 0 0 60px -30px rgba(184, 50, 38, 0.25);
+}
+
+/* 3D Tarot Card Flip Utilities */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-astrolabe-slow {
+  animation: spinSlow 140s linear infinite;
+}
+
+/* Custom crisp scrollbar for dark canvas */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-void);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(247, 220, 184, 0.18);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(247, 220, 184, 0.32);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-astrolabe-slow {
+    animation: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

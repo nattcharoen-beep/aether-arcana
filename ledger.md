@@ -1,0 +1,10 @@
+# Engineering Ledger — AetherArcana-Tarot
+
+| Timestamp (ICT) | Stream | Agent / Role | Files / Artifact | QA Proof | Deploy / Repo Link |
+|---|---|---|---|---|---|
+| 2026-12-01 23:36 | RE Skill & Recon | `GitHub Skill Scout (Flash)` + `Cybermang Visual Inspector (Flash)` | `web-reverse-engineer/SKILL.md` + CyberMang visual/route spec | `SKILL.md` 65L YAML valid; 73 browser steps on cybermang.com | Pending |
+| 2026-12-01 23:38 | Architecture & DNA | Tier 0 Director | `plan.md`, `ledger.md`, `docs/cybermang-dna.json`, `docs/cybermang-dna.md` | `JSON_OK` + `ANTISLOP_0_HITS` verified | Pending |
+| 2026-12-01 23:45 | Copyright-Free Media | `Media & Asset Specialist (Flash)` | `public/images/{hero-nebula,card-ember,og-cover,blog-1..5}.jpg` + `PROVENANCE.md` | All 8 JPGs `<220KB` visually verified (`PIL` + `read_file`) | Pending |
+| 2026-12-01 23:52 | Full-Stack Build | `Frontend Engineering Manager (Pro)` + 3 `ui-specialist`s | Next.js 16 + Tailwind v4 + 32 static routes + trilingual i18n + 22 Major Arcana + 5 blog essays | `npx tsc --noEmit` Exit 0; `next build` 32/32 pages; 0 banned residue | Pending |
+| 2026-12-02 00:29 | QA Remediation | `Remediation Engineering Manager (Flash)` + 3 `ui-specialist`s | `scripts/postbuild-rsc.mjs`, `sitemap.ts`, `not-found.tsx`, CSP headers, blog/navbar i18n sync, 2-row deck, card glyph/rotation, footer wrap, session/cookie hardening | `npx tsc --noEmit` Exit 0; `npm run build` 33 pages + 30 RSC aliases; Re-verifying with Playwright | Pending |
+| 2026-12-01 23:51 | Core & Frontend Swarm | `Frontend Dept Manager` + 3 Tier 2 `ui-specialist` (`Shell & Home`, `Tarot & Auth`, `Commerce & Editorial` — Flash) | Next.js 16 + Tailwind v4 scaffold, `src/lib/{locales/*,i18n,session}`, `src/data/{tarotDeck,blogPosts}`, all 32 static routes & components, `COPYRIGHT_CLEARANCE.md` | `npx tsc --noEmit` exit 0; `npm run build` 32/32 static pages in `out/`; `0` banned strings; `0` files >1MB; `out/_headers`, `robots.txt`, `favicon.svg`, `8` JPGs verified | Pending |
